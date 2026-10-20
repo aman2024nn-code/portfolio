@@ -69,8 +69,7 @@ portfolio/
 ## Contact
 
 - GitHub: [aman2024nn-code](https://github.com/aman2024nn-code)
-- Email: _add your email here_
-- LinkedIn: _add your link here_
+- Email: Aman.2024nn@gmail.com
 
 ## License
 
